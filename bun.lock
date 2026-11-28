@@ -26,7 +26,7 @@
         "vitest": "^1.6.1",
       },
       "peerDependencies": {
-        "@rokku-x/react-hook-modal": "0.10.4",
+        "@rokku-x/react-hook-modal": "0.11.1",
         "react": "^18.0.0",
         "react-dom": "^18.0.0",
         "zustand": "5.0.15",
@@ -224,7 +224,7 @@
 
     "@playwright/test": ["@playwright/test@1.63.0", "", { "dependencies": { "playwright": "1.63.0" }, "bin": { "playwright": "cli.js" } }, "sha512-oxMK4vllB9RK5NQ2l1pq1IfOf2AvnEuj/vYGDj0H2nMtmtZpKtCwt/l00GEO6xjGfpBNAvjovvYdCm50dRQkpQ=="],
 
-    "@rokku-x/react-hook-modal": ["@rokku-x/react-hook-modal@0.10.2", "", { "peerDependencies": { "react": "^18.0.0", "react-dom": "^18.0.0", "zustand": "^5.0.10" } }, "sha512-Qgb2GB0NhtCSID7VmjRXaqD+f0GLOcooUP2Mm/rb0wqeKb6O8A5PVBSwVP6Xdqf/HR2RGxpK77OyOGGppufLSg=="],
+    "@rokku-x/react-hook-modal": ["@rokku-x/react-hook-modal@0.11.1", "", { "peerDependencies": { "react": "^18.0.0", "react-dom": "^18.0.0", "zustand": "^5.0.10" } }, "sha512-Gj6FEt4ZOhQwJk+qGQkN8N/ewvU1beULgKXtqz9SIIEwf58JfyfHm5/iNxysU7xBcE1ws/CMryNp+rx9GsUmFg=="],
 
     "@rolldown/pluginutils": ["@rolldown/pluginutils@1.0.0-rc.3", "", {}, "sha512-eybk3TjzzzV97Dlj5c+XrBFW57eTNhzod66y9HrBlzJ6NsCrWCp/2kaPS3K9wJmurBC0Tdw4yPjXKZqlznim3Q=="],
 
