@@ -1,5 +1,11 @@
 # @rokku-x/react-hook-dialog
 
+## 1.2.9
+
+### Patch Changes
+
+- 2fb0ca3: Update the `@rokku-x/react-hook-modal` peer dependency to `0.11.3`.
+
 ## 1.2.8
 
 ### Patch Changes
