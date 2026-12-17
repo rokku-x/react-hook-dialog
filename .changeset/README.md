@@ -13,4 +13,4 @@ Common commands:
 
 Notes:
 - Make sure to commit the generated changeset files and version changes before creating a release.
-- The repo is configured to publish to npm with `publish:changeset` and the GitHub publish workflow expects `NPM_TOKEN` in repo secrets.
+- The `Release` workflow (`.github/workflows/release.yml`) runs `version:changeset` to open the version PR and `publish:changeset` to publish to npm once it is merged.
